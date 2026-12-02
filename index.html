@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pinfold</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>pinfold</h1>
+<p class="desc">Private, local-first tab manager for Chromium browsers. No tracking, no network </p>
+<div class="forknote">This is a fork of <a href="https://github.com/Tektrix/pinfold">Tektrix/pinfold</a>, kept for reference and contributions. It is not an original project.</div>
+<article><h1>Pinfold</h1>
+<p>A private, local-first tab manager for Chromium browsers. Free and open source.</p>
+<p><a href="https://chromewebstore.google.com/detail/pinfold-private-tab-manag/jicdahcnjncmdcblfmceljcobkgckope" rel="nofollow"><img src="https://camo.githubusercontent.com/231eafcdd42fe753bb107a2a3a6fe7ad8177643226c7cdb58ab7aac8eeba6afe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4368726f6d6525323057656225323053746f72652d416464253230746f2532304368726f6d652d3432383546343f7374796c653d666f722d7468652d6261646765266c6f676f3d676f6f676c656368726f6d65266c6f676f436f6c6f723d7768697465" alt="Get Pinfold for Chrome" data-canonical-src="https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-4285F4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="https://microsoftedge.microsoft.com/addons/detail/pinfold-private-tab-man/bhmddgchhmnnckoifdapdlfdimegnnej" rel="nofollow"><img src="https://camo.githubusercontent.com/0e5b6eed70bf0cdefe3313a3ac170928eb516fc66a77dccd4860e18817685493/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456467652532304164642d2d6f6e732d4765742532306974253230666f72253230456467652d3030373844373f7374796c653d666f722d7468652d6261646765266c6f676f3d6d6963726f736f667465646765266c6f676f436f6c6f723d7768697465" alt="Get Pinfold for Edge" data-canonical-src="https://img.shields.io/badge/Edge%20Add--ons-Get%20it%20for%20Edge-0078D7?style=for-the-badge&amp;logo=microsoftedge&amp;logoColor=white" style="max-width: 100%;"></a></p>
+<p>Pinfold closes the tabs you are not using and keeps them in a searchable, folder-organized list, so you can reopen them later. Everything is stored in your browser on your device. Nothing is sent anywhere.</p>
+<ul>
+<li><strong>Private by design.</strong> No servers, no account, no analytics. Pinfold makes no network requests.</li>
+<li><strong>Organized.</strong> Save tabs straight into folders and subfolders, then search, sort, star and lock them.</li>
+<li><strong>Lighter browser.</strong> Close tabs you aren't using, or put them to sleep without closing them.</li>
+<li><strong>Yours to keep.</strong> Export and import OneTab-style text, Markdown or JSON at any time.</li>
+</ul>
+<p>Works in Chrome, Edge, Brave and other Chromium-based browsers. <em>(A pinfold is a pen for rounding up strays.)</em></p>
+<p><strong>Website:</strong> <a href="https://pinfold.page" rel="nofollow">pinfold.page</a> · <strong>Privacy policy:</strong> <a href="https://pinfold.page/privacy" rel="nofollow">pinfold.page/privacy</a> · <strong>Latest version:</strong> <a href="https://github.com/Tektrix/pinfold/releases/latest">release notes</a> · <a href="CHANGELOG.md">changelog</a> · <strong>Contact:</strong> <a href="mailto:info@pinfold.page">info@pinfold.page</a></p>
+<p><a href="https://github.com/Tektrix/pinfold/releases/latest"><img src="https://camo.githubusercontent.com/943afd5598f5d200064784eb24148e3e85dc219515e7b21ae7b74c255f4e2a6b/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f762f72656c656173652f54656b747269782f70696e666f6c643f6c6162656c3d72656c65617365" alt="Latest release" data-canonical-src="https://img.shields.io/github/v/release/Tektrix/pinfold?label=release" style="max-width: 100%;"></a><br>
+<a href="https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3" rel="nofollow"><img src="https://camo.githubusercontent.com/95f286989f9a73c8d067a14feecf1a64aa9cd45e174b2995977519a345b4ee1e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4368726f6d65253230457874656e73696f6e2d4d616e696665737425323056332d3432383546343f6c6f676f3d676f6f676c656368726f6d65266c6f676f436f6c6f723d7768697465" alt="Manifest V3" data-canonical-src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-4285F4?logo=googlechrome&amp;logoColor=white" style="max-width: 100%;"></a><br>
+<a href="LICENSE"><img src="https://camo.githubusercontent.com/f0cb8ba13592d31161791daf5df230b9e7c063b00e304ac5a2f0661e7e2c8a57/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c6963656e73652d4d49542d626c75652e737667" alt="License: MIT" data-canonical-src="https://img.shields.io/badge/License-MIT-blue.svg" style="max-width: 100%;"></a></p>
+<themed-picture data-catalyst-inline="true"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="site/assets/cards-dark.png">
+  <img src="site/assets/cards-light.png" alt="The Pinfold dashboard in cards view: saved tabs organized in nested folders, each shown as a card with a preview of the page.">
+</picture></themed-picture>
+<hr>
+<h2>Features</h2>
+<p><strong>Saving tabs</strong></p>
+<ul>
+<li>Save tabs from the toolbar popup, the right-click menu, or keyboard shortcuts.</li>
+<li>Choose what to save: all tabs in the window, the current tab, tabs to the left, tabs to the right, or all tabs except the active one.</li>
+<li>Choose where to save from the popup: a recent folder, a new folder, or any other folder. Tabs saved without a folder can be filed from the dashboard right after saving, and an optional setting puts each Collapse All into its own new folder.</li>
+<li>Pinned tabs are left open by default (configurable).</li>
+<li>Excluded domains are never saved by the multi-tab actions. An entry like <code class="notranslate">example.com</code> matches that domain and its subdomains; an entry with a port, like <code class="notranslate">localhost:3000</code>, matches that host and port exactly.</li>
+<li>Incognito tabs are never saved.</li>
+<li>Sleep other tabs: free their memory without closing them. Chrome reloads a tab when you click it.</li>
+<li>"Skip Duplicate Tabs When Saving" (off by default, in Options) saves a page only once when the same URL is open in several tabs. The duplicate tabs are still closed.</li>
+<li>The toolbar icon shows a badge with the number of saved tabs.</li>
+</ul>
+<p><strong>Dashboard</strong></p>
+<ul>
+<li>Nested folders and subfolders in a sidebar tree.</li>
+<li>List view and cards view.</li>
+<li>Search across tab titles, URLs and domains (case-insensitive substring match). Press <kbd>/</kbd> or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>K</kbd> to focus the search box.</li>
+<li>Drag and drop to reorder tabs within a group, move tabs between groups, and move groups into folders.</li>
+<li>Star items to add them to the <strong>Favorites</strong> filter.</li>
+<li>Lock items to prevent them from being deleted.</li>
+<li>Rename tabs and folders with the pencil buttons; group titles can be edited inline.</li>
+<li>Sort by newest, oldest, most tabs, or name; the selected order is remembered across reloads.</li>
+<li>Restore one item, a group, or everything. By default, restored tabs are removed from the list; you can choose to keep them instead. Locked items are always kept.</li>
+<li>Dark, light, or system theme.</li>
+</ul>
+<p><strong>Page previews (optional, off by default)</strong></p>
+<ul>
+<li>Turn on "Capture Page Previews" in Options to show thumbnails in cards view.</li>
+<li>Turning it on asks Chrome for the optional "access all sites" permission, which screenshot capture requires.</li>
+<li>While it is on, saving tabs briefly switches to each tab to capture a low-quality JPEG thumbnail. Thumbnails are stored locally only.</li>
+<li>Previews are never included in exports or backups. Options has a button to delete all stored previews.</li>
+<li>In cards view, hovering a card shows a larger preview. An expand button opens the full screenshot in a window; close it with <code class="notranslate">Esc</code>, the close button, or a click outside it.</li>
+</ul>
+<p><strong>Memory estimate</strong></p>
+<ul>
+<li>The sidebar shows a rough estimate of memory freed, based on about 50 MB per saved tab. Extensions cannot measure the real memory a tab used, so treat this number as a ballpark, not a measurement.</li>
+</ul>
+<hr>
+<h2>Privacy</h2>
+<ul>
+<li>No analytics, telemetry, or tracking.</li>
+<li>No remote scripts, fonts, or CDNs. All code ships inside the extension.</li>
+<li>Saved tabs, folders and settings are stored only in <code class="notranslate">chrome.storage.local</code> on your device.</li>
+<li>Favicons are read from the browser's local favicon cache. Pinfold does not request anything from the websites you saved.</li>
+</ul>
+<p>See <a href="PRIVACY.md">PRIVACY.md</a> for the full privacy policy.</p>
+<hr>
+<h2>Permissions</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why it is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code class="notranslate">tabs</code></td>
+<td>Read the titles and URLs of open tabs so they can be saved, and close or reopen tabs.</td>
+</tr>
+<tr>
+<td><code class="notranslate">storage</code></td>
+<td>Store saved tabs, folders and settings locally in <code class="notranslate">chrome.storage.local</code>.</td>
+</tr>
+<tr>
+<td><code class="notranslate">unlimitedStorage</code></td>
+<td>Lift the default local storage quota so large collections of saved tabs (and optional previews) fit.</td>
+</tr>
+<tr>
+<td><code class="notranslate">contextMenus</code></td>
+<td>Add the Pinfold entries to the right-click menu.</td>
+</tr>
+<tr>
+<td><code class="notranslate">favicon</code></td>
+<td>Show site icons from the browser's local favicon cache, without contacting websites.</td>
+</tr>
+<tr>
+<td><code class="notranslate">&lt;all_urls&gt;</code> (optional host permission)</td>
+<td>Only requested if you turn on page previews. Chrome requires it for <code class="notranslate">captureVisibleTab</code>, the API that takes the thumbnail screenshot. Not granted at install.</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<hr>
+<h2>Install</h2>
+<ul>
+<li><strong>Microsoft Edge:</strong> <a href="https://microsoftedge.microsoft.com/addons/detail/pinfold-private-tab-man/bhmddgchhmnnckoifdapdlfdimegnnej" rel="nofollow">Get Pinfold from Edge Add-ons</a></li>
+<li><strong>Chrome, Brave and other Chromium browsers:</strong> <a href="https://chromewebstore.google.com/detail/pinfold-private-tab-manag/jicdahcnjncmdcblfmceljcobkgckope" rel="nofollow">Get Pinfold from the Chrome Web Store</a></li>
+</ul>
+<p><strong>Load unpacked (for development):</strong></p>
+<ol>
+<li>Clone the repository:
+<div class="highlight highlight-source-shell"><pre class="notranslate">git clone https://github.com/Tektrix/pinfold.git</pre></div>
+</li>
+<li>Open the extensions page: <code class="notranslate">chrome://extensions</code> (Chrome, Brave) or <code class="notranslate">edge://extensions</code> (Edge).</li>
+<li>Turn on <strong>Developer mode</strong>.</li>
+<li>Click <strong>Load unpacked</strong> and select the cloned folder (the one containing <code class="notranslate">manifest.json</code>).</li>
+<li>Optionally pin the extension to the toolbar.</li>
+</ol>
+<hr>
+<h2>Keyboard shortcuts</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Windows / Linux</th>
+<th>macOS</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></td>
+<td>Save all tabs in the current window</td>
+</tr>
+<tr>
+<td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td>
+<td>Save the current tab</td>
+</tr>
+<tr>
+<td><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd></td>
+<td><kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd></td>
+<td>Open the dashboard</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>In the dashboard: <kbd>/</kbd> or <kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>K</kbd> focuses search, <kbd>Esc</kbd> leaves the search box, closes the import/export dialog, or closes the page preview. Select a sidebar item and press <kbd>Delete</kbd> (the Delete key on Mac) to delete it.</p>
+<p>The browser may not assign a suggested shortcut if another extension already uses it. You can change shortcuts at <code class="notranslate">chrome://extensions/shortcuts</code> (or <code class="notranslate">edge://extensions/shortcuts</code>).</p>
+<hr>
+<h2>Import and export</h2>
+<p>Open <strong>Import / Export</strong> in the dashboard.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Format</th>
+<th>Export</th>
+<th>Import</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OneTab text</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>One <code class="notranslate">URL | Title</code> per line; blank lines separate groups. Compatible with OneTab's import/export.</td>
+</tr>
+<tr>
+<td>Markdown</td>
+<td>Yes</td>
+<td>Yes</td>
+<td><code class="notranslate">## Group</code> headings with <code class="notranslate">- [Title](URL)</code> links.</td>
+</tr>
+<tr>
+<td>JSON backup</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Groups and tabs: titles, URLs, dates, and starred/locked/pinned flags. Folders are not included (see Known limitations).</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p>Options also has a <strong>Download Full Backup (JSON)</strong> button.</p>
+<p>Imports can be merged with your existing tabs or replace them. Imported items get fresh ids, and only <code class="notranslate">http</code>, <code class="notranslate">https</code>, <code class="notranslate">ftp</code>, <code class="notranslate">file</code>, <code class="notranslate">chrome</code>, <code class="notranslate">edge</code> and <code class="notranslate">brave</code> URLs are accepted.</p>
+<hr>
+<h2>Known limitations</h2>
+<ul>
+<li><strong>Folders are not included in backups.</strong> JSON backups contain groups and tabs but not the folder tree or which folder a group belongs to. After importing a backup, everything lands at the root.</li>
+<li><strong>The memory number is an estimate</strong> (about 50 MB per saved tab), not a measurement.</li>
+<li><strong>Previews slow down saving.</strong> Chrome limits screenshots to about two per second, so saving many tabs with previews on takes a while, and you will see the tabs switch.</li>
+<li><strong>Search is substring matching</strong>, not fuzzy search.</li>
+<li><strong>No sync.</strong> Data stays in one browser profile on one device. Use export/import to move it.</li>
+<li>Excluded domains and the pinned-tab setting apply to the multi-tab actions. "Save the current tab" always saves the tab you asked for.</li>
+<li>Some browser-internal pages may refuse to reopen. Tabs that fail to open stay in your list.</li>
+</ul>
+<hr>
+<h2>Development</h2>
+<p>There is no build step and no dependencies: plain JavaScript, HTML and CSS. Edit the files and click the reload icon in <code class="notranslate">chrome://extensions</code>.</p>
+<pre class="notranslate"><code class="notranslate">manifest.json
+background/service_worker.js   Context menus, shortcuts, saving and restoring tabs, preview capture, badge
+dashboard/                     Dashboard page: folders, views, search, drag and drop, import/export dialog
+popup/                         Toolbar popup with the save actions
+options/                       Settings page
+utils/storage.js               chrome.storage.local wrapper, settings defaults, URL safety checks
+utils/export_import.js         OneTab, Markdown and JSON export and import parsing
+utils/groups.js                Group display name and sorting helpers (getGroupDisplayName, compareGroups)
+utils/icons.js                 Inline SVG icons and small helpers
+icons/                         Extension icons (16, 32, 48, 128 px)
+generate_icons.js              Script that regenerates the PNG icons
+scripts/package.js             Builds dist/pinfold-&lt;version&gt;.zip for the Chrome Web Store and Edge Add-ons
+scripts/build-privacy-page.js  Builds site/privacy.html from PRIVACY.md
+site/                          Static landing and privacy site (served at pinfold.page)
+store/                         Chrome Web Store and Edge Add-ons listing text, promo tiles, and screenshots
+test_pinfold.js                Validation script (manifest, icons, network isolation, parsers)
+tests/                         Unit tests (node:test)
+</code></pre>
+<p>Run the test suite with Node.js:</p>
+<div class="highlight highlight-source-shell"><pre class="notranslate">npm <span class="pl-c1">test</span></pre></div>
+<p>This runs both the validation script and the unit test suite:</p>
+<div class="highlight highlight-source-shell"><pre class="notranslate">node test_pinfold.js
+node --test <span class="pl-s"><span class="pl-pds">"</span>tests/*.test.js<span class="pl-pds">"</span></span></pre></div>
+<p><code class="notranslate">npm run package</code> builds the store zip in <code class="notranslate">dist/</code>.</p>
+<p>The website in <code class="notranslate">site/</code> is static and is served at <a href="https://pinfold.page" rel="nofollow">pinfold.page</a> by Cloudflare (<code class="notranslate">wrangler.jsonc</code>). After changing <code class="notranslate">PRIVACY.md</code>, run <code class="notranslate">npm run build:site</code> to regenerate <code class="notranslate">site/privacy.html</code>. Maintainers deploy the site with <code class="notranslate">npx wrangler deploy</code>.</p>
+<hr>
+<h2>Contributing</h2>
+<p>If Pinfold is useful to you, a ⭐ on this repository helps other people find it.</p>
+<p>Issues and pull requests are welcome. Start with <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> for setup, tests and the rules the code follows.</p>
+<ul>
+<li>New here? Pick an issue labeled <a href="https://github.com/Tektrix/pinfold/labels/good%20first%20issue">good first issue</a>.</li>
+<li>Everyone taking part follows the <a href="CODE_OF_CONDUCT.md">Code of Conduct</a>.</li>
+<li>Found a security problem? Report it privately as described in <a href="SECURITY.md">SECURITY.md</a>, not in a public issue.</li>
+</ul>
+<hr>
+<h2>License</h2>
+<p><a href="LICENSE">MIT</a></p></article>
+<footer><a href="https://github.com/ZiadtahaM/pinfold">View on GitHub</a></footer>
+</main></body></html>
